@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "800032289093",
+    "project_id": "fravellers-57a93",
+    "storage_bucket": "fravellers-57a93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800032289093:android:98d16435e67da3e99dce2c",
+        "android_client_info": {
+          "package_name": "com.example.fravellers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI2CVc7uB4BPvkl5nvgliq2oRqPH--SaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800032289093:android:d4bd1e33988c5bda9dce2c",
+        "android_client_info": {
+          "package_name": "com.fravellers.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI2CVc7uB4BPvkl5nvgliq2oRqPH--SaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
